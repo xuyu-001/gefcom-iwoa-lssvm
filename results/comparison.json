@@ -1,0 +1,197 @@
+{
+  "dataset": "GEFCom2012 system load",
+  "horizon_hours": 1,
+  "hours": 168,
+  "unit": "MW",
+  "summary": {
+    "iwoa_mh_lssvm": {
+      "rmse_mean": 40.22293953742522,
+      "rmse_std": 0.0482891249450018,
+      "mae_mean": 31.599160472887583,
+      "evaluations_mean": 168.3,
+      "wilcoxon_p_vs_woa": 0.6953125
+    },
+    "lssvm_default": {
+      "rmse_mean": 47.778259032135175,
+      "rmse_std": 0.0,
+      "mae_mean": 37.396413484468795,
+      "evaluations_mean": 0.0,
+      "wilcoxon_p_vs_woa": 0.001953125
+    },
+    "woa_lssvm": {
+      "rmse_mean": 40.260524523915926,
+      "rmse_std": 0.12360236476930098,
+      "mae_mean": 31.63674013495443,
+      "evaluations_mean": 150.0
+    }
+  },
+  "paired_runs": [
+    {
+      "model": "woa_lssvm",
+      "seed": 11.0,
+      "rmse": 40.22940024650084,
+      "gamma": 10000.0,
+      "sigma": 83.89418621319601,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 11.0,
+      "rmse": 40.253041505147166,
+      "gamma": 10000.0,
+      "sigma": 84.83238793918164,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 23.0,
+      "rmse": 40.199436295004425,
+      "gamma": 10000.0,
+      "sigma": 82.71233989749614,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 23.0,
+      "rmse": 40.260207541693255,
+      "gamma": 10000.0,
+      "sigma": 85.11790119855881,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 37.0,
+      "rmse": 40.22580355734345,
+      "gamma": 10000.0,
+      "sigma": 83.75192119711126,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 37.0,
+      "rmse": 40.21493038164012,
+      "gamma": 10000.0,
+      "sigma": 83.32253381557815,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 53.0,
+      "rmse": 40.22529690892811,
+      "gamma": 10000.0,
+      "sigma": 83.7318904013332,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 53.0,
+      "rmse": 40.24782977226904,
+      "gamma": 10000.0,
+      "sigma": 84.62507989603876,
+      "evaluations": 171.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 71.0,
+      "rmse": 40.222339888396306,
+      "gamma": 9998.36847359741,
+      "sigma": 83.61079010886255,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 71.0,
+      "rmse": 40.25875558851997,
+      "gamma": 10000.0,
+      "sigma": 85.06000705239563,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 89.0,
+      "rmse": 40.232632662473335,
+      "gamma": 10000.0,
+      "sigma": 84.0221438189905,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 89.0,
+      "rmse": 40.131278914707856,
+      "gamma": 9873.423467278579,
+      "sigma": 79.73333239340145,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 113.0,
+      "rmse": 40.610695932299706,
+      "gamma": 10000.0,
+      "sigma": 100.0,
+      "evaluations": 96.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 113.0,
+      "rmse": 40.274506419382135,
+      "gamma": 10000.0,
+      "sigma": 85.68930007261982,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 101.0,
+      "rmse": 40.231233924814646,
+      "gamma": 10000.0,
+      "sigma": 83.96676185075904,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 101.0,
+      "rmse": 40.22617880306954,
+      "gamma": 10000.0,
+      "sigma": 83.76675843125014,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 139.0,
+      "rmse": 40.2273466967146,
+      "gamma": 10000.0,
+      "sigma": 83.81294458532707,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 139.0,
+      "rmse": 40.21443599753955,
+      "gamma": 10000.0,
+      "sigma": 83.30303429303716,
+      "evaluations": 168.0
+    },
+    {
+      "model": "woa_lssvm",
+      "seed": 127.0,
+      "rmse": 40.20105912668387,
+      "gamma": 10000.0,
+      "sigma": 82.77616443330457,
+      "evaluations": 156.0
+    },
+    {
+      "model": "iwoa_mh_lssvm",
+      "seed": 127.0,
+      "rmse": 40.14823045028355,
+      "gamma": 10000.0,
+      "sigma": 80.70671658494828,
+      "evaluations": 168.0
+    }
+  ],
+  "hour_example": {
+    "seed": 11.0,
+    "timestamp": "2008-06-23 00:00:00",
+    "actual": 1324.045,
+    "prediction": 1326.9425775718762,
+    "residual": -2.897577571876127
+  }
+}
