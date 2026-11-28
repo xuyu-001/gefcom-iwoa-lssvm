@@ -1,0 +1,67 @@
+{
+  "dataset": {
+    "path": "data/processed/gefcom2012/system_load_2004_2008.csv",
+    "time_col": "timestamp",
+    "load_col": "load_mw",
+    "timestamp_format": null,
+    "keep_gaps": true,
+    "max_gap_interpolate": 0
+  },
+  "features": {
+    "lags": 24,
+    "rolling_windows": [
+      24,
+      168
+    ],
+    "include_calendar": true
+  },
+  "split": {
+    "train_ratio": 0.7,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "validation_start": "2008-03-01 00:00:00",
+    "test_start": "2008-06-23 00:00:00",
+    "test_end": "2008-06-29 23:00:00"
+  },
+  "lssvm": {
+    "gamma_bounds": [
+      0.01,
+      10000.0
+    ],
+    "sigma_bounds": [
+      0.01,
+      100.0
+    ],
+    "default_gamma": 10.0,
+    "default_sigma": 5.0,
+    "max_search_train": 500,
+    "max_final_train": 3000,
+    "search_cv_folds": 1,
+    "refit_on_train_validation": true
+  },
+  "optimization": {
+    "population": 12,
+    "iterations": 12,
+    "patience": 6,
+    "levy_fraction": 0.2,
+    "annealing_rate": 0.85
+  },
+  "experiment": {
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89,
+      101,
+      113,
+      127,
+      139
+    ]
+  },
+  "output": {
+    "dir": "outputs/gefcom2012_full",
+    "figure_dir": "outputs/gefcom2012_full/figures"
+  }
+}
