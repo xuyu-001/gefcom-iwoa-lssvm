@@ -1,4 +1,4 @@
-# 逐小时电力负荷预测 · IWOA-MH–LSSVM
+# gefcom-iwoa-lssvm（改进鲸鱼算法电力负荷预测）
 
 在每个整点，用已经观察到的系统负荷预测下一小时的需求。项目将 GEFCom2012 的 20 个区域按小时求和，再用多策略鲸鱼优化选择 RBF 最小二乘支持向量机的正则参数和核宽度。
 
@@ -65,3 +65,10 @@ python run.py --seed 11
 ---
 
 **分享缘起**　代码编写、实验运行和结果整理主要由 AI 完成。出于个人兴趣把过程留下来，希望这份按时间切分的实例能给做预测类毕业设计的同学一点参考。
+
+## 发布下载
+
+当前整理版提供完整代码包、仓库内随附的模型与结果，以及 SHA256 校验文件。
+
+- [GitHub Releases](https://github.com/xuyu-001/gefcom-iwoa-lssvm/releases)
+- [自建 Git Releases](https://git.xuyu001.work/xuyu/gefcom-iwoa-lssvm/releases)
